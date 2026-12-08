@@ -1,66 +1,129 @@
-
+<!DOCTYPE html>
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="แบบฟอร์มติดต่อ">
-    <title>ติดต่อเรา</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="พอร์ตโฟลิโอส่วนตัวและรายวิชาที่ลงทะเบียนของ นางสาวอภิญญารัตน์ พะวงจิตร์">
+  <title>พอร์ตโฟลิโอของฉัน</title>
 </head>
 
-<body style="background-color: #f4f7f6; font-family: sans-serif; color: #333333; padding: 20px;">
+<body style="background-color: #f4f7f6; font-family: sans-serif; color: #212529; padding: 20px;">
 
-    <header>
-        <h1>ติดต่อเรา</h1>
-    </header>
+  <!-- ส่วนหัวของหน้าเว็บ -->
+  <header>
+    <!-- รูปภาพโปรไฟล์มุมซ้ายบน -->
+    <img src="รูปนิสิต.JPG" alt="รูปโปรไฟล์ของอภิญญารัตน์" width="140" height="140" fetchpriority="high"
+      style="display: block; width: 140px; height: 140px; object-fit: cover; border-radius: 50%; border: 3px solid #146c43; margin-bottom: 10px;">
 
-    <main>
-        <form action="#" method="POST">
-            <fieldset>
-                <legend>แบบฟอร์มติดต่อ</legend>
+    <h1 style="color: #146c43; margin-top: 0;">พอร์ตโฟลิโอของฉัน</h1>
+  </header>
 
-                <label for="name">ชื่อ</label>
-                <input type="text" id="name" name="name" required>
+  <!-- ส่วนเนื้อหาหลักของหน้าเว็บ -->
+  <main>
+    <!-- ย่อหน้าแนะนำตัวของฉัน -->
+    <p style="background-color: #ffffff; padding: 15px; border-left: 5px solid #146c43; line-height: 1.6;">
+      ฉันชื่อ <strong>นางสาวอภิญญารัตน์ พะวงจิตร์</strong> รหัสนิสิต <strong>68160173</strong><br>
+      กำลังศึกษาอยู่สาขาเทคโนโลยีสารสนเทศเพื่ออุตสาหกรรมดิจิทัล คณะวิทยาการสารสนเทศ มหาวิทยาลัยบูรพา<br>
+      ปัจจุบันกำลังศึกษารายวิชา <strong>Front-End Web Development</strong> และสนใจงานด้าน <em>UI/UX</em> เป็นพิเศษ
+    </p>
 
-                <br><br>
+    <hr style="border: 0; border-top: 1px solid #cccccc; margin: 20px 0;">
 
-                <label for="email">อีเมล</label>
-                <input type="email" id="email" name="email" required>
+    <!-- หมวดหมู่ทักษะ -->
+    <section>
+      <h2 style="color: #343a40;">ทักษะที่กำลังศึกษา</h2>
+      <ul style="color: #212529;">
+        <li><span style="color: #b03412; font-weight: bold;">HTML</span></li>
+        <li><span style="color: #0d5082; font-weight: bold;">CSS</span></li>
+        <li><span style="color: #7a5c00; font-weight: bold;">JavaScript</span></li>
+      </ul>
+    </section>
 
-                <br><br>
+    <!-- หมวดหมู่ประสบการณ์หรือผลงาน -->
+    <section>
+      <h2 style="color: #343a40;">ประสบการณ์และผลงาน</h2>
+      <ul style="color: #212529;">
+        <li>พัฒนาเว็บพอร์ตโฟลิโอส่วนตัวด้วย HTML และรันผ่าน Docker (Nginx)</li>
+        <li>บริหารจัดการซอร์สโค้ดและเวอร์ชันของงานด้วย Git และ GitHub</li>
+      </ul>
+    </section>
 
-                <label for="phone">เบอร์โทรศัพท์</label>
-                <input type="tel" id="phone" name="phone"
-                    placeholder="0812345678"
-                    pattern="0[0-9]{9}"
-                    maxlength="10" required>
+    <!-- หมวดหมู่ช่องทางการติดต่อ -->
+    <section>
+      <h2 style="color: #343a40;">ช่องทางการติดต่อ</h2>
+      <p style="line-height: 2;">
+        สามารถติดตามและติดต่อได้ที่:<br>
+        <a href="https://github.com/68160173-design" target="_blank" rel="noopener noreferrer"
+          style="color: #146c43; font-weight: bold; display: inline-block; padding: 6px 12px 6px 0; margin-right: 12px;">GitHub</a>
+        <a href="https://www.instagram.com/janeggenn?fqnt=OG85MXE2cGU5OGo%3D&utm_source=qr" target="_blank"
+          rel="noopener noreferrer"
+          style="color: #a61e61; font-weight: bold; display: inline-block; padding: 6px 12px;">Instagram
+          (@janeggenn)</a>
+      </p>
+    </section>
 
-                <br><br>
+    <!-- หมวดหมู่รายวิชาที่ลงทะเบียน -->
+    <section>
+      <h2 style="color: #343a40;">รายวิชาที่ลงทะเบียน</h2>
+      <table>
+        <caption>
+          รายวิชาที่ลงทะเบียนภาคเรียนนี้
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">รหัสวิชา</th>
+            <th scope="col">ชื่อวิชา</th>
+            <th scope="col">หน่วยกิต</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>72820569</td>
+            <td>Environmental Health and Tourism</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>88520365</td>
+            <td>Probability and Statistics for Computing</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88723165</td>
+            <td>Computer Network Technology</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88726065</td>
+            <td>Front-End Web Development</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88727065</td>
+            <td>User Interface and User Experience Design</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88727165</td>
+            <td>Multimedia Production</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>89530064</td>
+            <td>Opportunities and Challenges for Future Careers</td>
+            <td>2</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
 
-                <label for="topic">หัวข้อ</label>
-                <select id="topic" name="topic">
-                    <option value="question">สอบถามทั่วไป</option>
-                    <option value="complaint">แจ้งปัญหา</option>
-                </select>
-
-                <br><br>
-
-                <label for="message">ข้อความ</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
-
-            </fieldset>
-
-            <br>
-
-            <button type="submit">ส่งข้อความ</button>
-            <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">×</button>
-
-        </form>
-    </main>
-
-    <footer>
-        <p>© 2569 นางสาวอภิญญารัตน์ พะวงจิตร์</p>
-    </footer>
+  <!-- ส่วนท้ายหน้าเว็บ -->
+  <footer style="margin-top: 30px; border-top: 1px solid #cccccc; padding-top: 10px; color: #495057; font-size: 0.9em;">
+    <p>&copy; 2569 นางสาวอภิญญารัตน์ พะวงจิตร์</p>
+  </footer>
 
 </body>
+
 </html>
